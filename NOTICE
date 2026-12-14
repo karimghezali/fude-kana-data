@@ -23,6 +23,12 @@ Statement of changes
 3. Resampled each stroke into an ordered sequence of points.
 4. Computed, per stroke, a dominant direction vector and a closed-loop flag.
 5. Normalised all coordinates into a unit-square reference frame.
+6. Modified the shape of one stroke (27 August 2026): hiragana り (U+308A),
+   stroke 1. Its vertical extent is scaled by 0.834473 about the stroke's
+   starting point; horizontal positions are unchanged. The stroke's direction
+   vector was recomputed. Stroke 2 is unchanged.
+
+Source release of the original data: KanjiVG r20250816.
 
 Stroke count and stroke order are unchanged from the original data.
 No stroke was added, removed, or reordered.
@@ -33,7 +39,8 @@ This data is published here in unencumbered form, without any technological
 protection measure, so that any recipient may exercise the rights granted by
 CC BY-SA 3.0.
 
-A copy of this data is also embedded in the Fude iOS application
-(https://fudejapanese.com). The application binary is distributed through the
-Apple App Store; that distribution does not restrict the rights granted over
-this data, which remains available here under CC BY-SA 3.0.
+A copy of this data is also embedded in the Fude application for iOS and
+Android (https://fudejapanese.com). The application binaries are distributed
+through the Apple App Store and Google Play; that distribution does not
+restrict the rights granted over this data, which remains available here under
+CC BY-SA 3.0.
